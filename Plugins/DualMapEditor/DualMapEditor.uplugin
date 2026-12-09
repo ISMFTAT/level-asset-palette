@@ -1,0 +1,20 @@
+{
+  "FileVersion": 3,
+  "Version": 10,
+  "VersionName": "2.3.3",
+  "FriendlyName": "Dual Map Editor",
+  "Description": "Move actors in a temporary preview of a saved level, then copy or drag them into your working level. The palette can stay on top.",
+  "Category": "Editor",
+  "EnabledByDefault": true,
+  "CanContainContent": false,
+  "LocalizationTargets": [
+    { "Name": "DualMapEditor", "LoadingPolicy": "Editor" }
+  ],
+  "Modules": [
+    {
+      "Name": "DualMapEditor",
+      "Type": "Editor",
+      "LoadingPhase": "Default"
+    }
+  ]
+}

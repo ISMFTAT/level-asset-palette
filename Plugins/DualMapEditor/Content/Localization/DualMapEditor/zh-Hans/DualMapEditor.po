@@ -1,0 +1,120 @@
+﻿# DualMapEditor Chinese (Simplified) translation.
+# Fill out your copyright notice in the Description page of Project Settings.
+# 
+msgid ""
+msgstr ""
+"Project-Id-Version: DualMapEditor\n"
+"POT-Creation-Date: 2026-12-04 13:53\n"
+"PO-Revision-Date: 2026-12-04 13:53\n"
+"Language-Team: \n"
+"Language: zh-Hans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. Key:	OpenPreview
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(121)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(121)
+msgctxt "DualMapEditor,OpenPreview"
+msgid "Open in Level Asset Palette"
+msgstr "在关卡素材面板中打开"
+
+#. Key:	OpenPreviewTip
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(122)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(122)
+msgctxt "DualMapEditor,OpenPreviewTip"
+msgid "Browse this level and copy or drag its actors into the current level."
+msgstr "浏览此关卡，可将选中的物体复制或拖入当前关卡。"
+
+#. Key:	AssetPalette
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(127)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(127)
+msgctxt "DualMapEditor,AssetPalette"
+msgid "Level Asset Palette"
+msgstr "关卡素材面板"
+
+#. Key:	AssetPaletteTip
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(128)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(128)
+msgctxt "DualMapEditor,AssetPaletteTip"
+msgid "Open the level asset palette."
+msgstr "打开关卡素材面板。"
+
+#. Key:	ToggleTopmost
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(131)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(131)
+msgctxt "DualMapEditor,ToggleTopmost"
+msgid "Keep This Editor Window on Top"
+msgstr "当前编辑器窗口置顶"
+
+#. Key:	ToggleTopmostTip
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(132)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(132)
+msgctxt "DualMapEditor,ToggleTopmostTip"
+msgid "Keep this editor window above other windows. Click again to turn this off."
+msgstr "让当前编辑器主窗口显示在其他普通窗口上方。再次点击可取消。"
+
+#. Key:	LoadFailed
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(149)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(149)
+msgctxt "DualMapEditor,LoadFailed"
+msgid "Could not preview {0}."
+msgstr "无法预览“{0}”。"
+
+#. Key:	ChooseLevelTip
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(212)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(212)
+msgctxt "DualMapEditor,ChooseLevelTip"
+msgid "Choose a saved level to browse."
+msgstr "选择要浏览的已保存关卡。"
+
+#. Key:	ChooseLevel
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(217)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(217)
+msgctxt "DualMapEditor,ChooseLevel"
+msgid "Choose Level"
+msgstr "选择关卡"
+
+#. Key:	CopySelection
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(222)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(222)
+msgctxt "DualMapEditor,CopySelection"
+msgid "Copy Selection"
+msgstr "复制所选物体"
+
+#. Key:	CopySelectionTip
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(223)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(223)
+msgctxt "DualMapEditor,CopySelectionTip"
+msgid "Copy the selected actors. Paste them into the current level with Ctrl+V."
+msgstr "复制选中的物体，按 Ctrl+V 粘贴到当前关卡。"
+
+#. Key:	PinPaletteTip
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(231)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(231)
+msgctxt "DualMapEditor,PinPaletteTip"
+msgid "Keep the palette above other windows."
+msgstr "让素材面板保持在其他窗口上方。"
+
+#. Key:	PinPalette
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(233)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(233)
+msgctxt "DualMapEditor,PinPalette"
+msgid "Keep on Top"
+msgstr "窗口置顶"
+
+#. Key:	PartitionedPreview
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(240)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(240)
+msgctxt "DualMapEditor,PartitionedPreview"
+msgid "World Partition: only loaded actors are shown."
+msgstr "世界分区关卡仅显示已加载的物体。"
+
+#. Key:	CopyFailed
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/SLevelAssetPreview.cpp(68)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/SLevelAssetPreview.cpp(68)
+msgctxt "DualMapEditor,CopyFailed"
+msgid "These actors could not be copied. Check for references to actors in the source level."
+msgstr "无法复制所选物体，请检查是否引用了示例关卡中的其他物体。"
+

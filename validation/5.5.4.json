@@ -1,0 +1,47 @@
+{
+  "engine": "5.5.4",
+  "platform": "Win64 Development Editor",
+  "renderer": "D3D11",
+  "build_exit": 0,
+  "msvc": "14.38.33145",
+  "sources": {
+    "DualMapEditor": {
+      "version": "2.3.3",
+      "tree_sha256": "8f62b7e6de31b52d392ff29d8da7a90d1d0514760e5f1a58e88f01bfd938bb52"
+    }
+  },
+  "reports": {
+    "DualMapEditor": {
+      "exit": 0,
+      "passed": true,
+      "recorded": "2026.12.08-23.30.46",
+      "tests": [
+        {
+          "fullTestPath": "DualMapEditor.AssetPalette.PointerGestures",
+          "state": "Success",
+          "warnings": 0,
+          "errors": 0
+        },
+        {
+          "fullTestPath": "DualMapEditor.AssetPalette.SublevelEnvironment",
+          "state": "Success",
+          "warnings": 0,
+          "errors": 0
+        },
+        {
+          "fullTestPath": "DualMapEditor.AssetPalette.VisualComparison",
+          "state": "Success",
+          "warnings": 0,
+          "errors": 0
+        },
+        {
+          "fullTestPath": "DualMapEditor.Preview.Transfer",
+          "state": "Success",
+          "warnings": 4,
+          "errors": 0
+        }
+      ]
+    }
+  },
+  "fixture": "Isolated editor project. Automatic asset validation on save disabled."
+}

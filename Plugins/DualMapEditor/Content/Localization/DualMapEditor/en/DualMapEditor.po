@@ -1,0 +1,120 @@
+﻿# DualMapEditor English translation.
+# Fill out your copyright notice in the Description page of Project Settings.
+# 
+msgid ""
+msgstr ""
+"Project-Id-Version: DualMapEditor\n"
+"POT-Creation-Date: 2026-12-04 13:53\n"
+"PO-Revision-Date: 2026-12-04 13:53\n"
+"Language-Team: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Key:	OpenPreview
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(121)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(121)
+msgctxt "DualMapEditor,OpenPreview"
+msgid "Open in Level Asset Palette"
+msgstr "Open in Level Asset Palette"
+
+#. Key:	OpenPreviewTip
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(122)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(122)
+msgctxt "DualMapEditor,OpenPreviewTip"
+msgid "Browse this level and copy or drag its actors into the current level."
+msgstr "Browse this level and copy or drag its actors into the current level."
+
+#. Key:	AssetPalette
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(127)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(127)
+msgctxt "DualMapEditor,AssetPalette"
+msgid "Level Asset Palette"
+msgstr "Level Asset Palette"
+
+#. Key:	AssetPaletteTip
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(128)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(128)
+msgctxt "DualMapEditor,AssetPaletteTip"
+msgid "Open the level asset palette."
+msgstr "Open the level asset palette."
+
+#. Key:	ToggleTopmost
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(131)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(131)
+msgctxt "DualMapEditor,ToggleTopmost"
+msgid "Keep This Editor Window on Top"
+msgstr "Keep This Editor Window on Top"
+
+#. Key:	ToggleTopmostTip
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(132)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(132)
+msgctxt "DualMapEditor,ToggleTopmostTip"
+msgid "Keep this editor window above other windows. Click again to turn this off."
+msgstr "Keep this editor window above other windows. Click again to turn this off."
+
+#. Key:	LoadFailed
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(149)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(149)
+msgctxt "DualMapEditor,LoadFailed"
+msgid "Could not preview {0}."
+msgstr "Could not preview {0}."
+
+#. Key:	ChooseLevelTip
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(212)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(212)
+msgctxt "DualMapEditor,ChooseLevelTip"
+msgid "Choose a saved level to browse."
+msgstr "Choose a saved level to browse."
+
+#. Key:	ChooseLevel
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(217)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(217)
+msgctxt "DualMapEditor,ChooseLevel"
+msgid "Choose Level"
+msgstr "Choose Level"
+
+#. Key:	CopySelection
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(222)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(222)
+msgctxt "DualMapEditor,CopySelection"
+msgid "Copy Selection"
+msgstr "Copy Selection"
+
+#. Key:	CopySelectionTip
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(223)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(223)
+msgctxt "DualMapEditor,CopySelectionTip"
+msgid "Copy the selected actors. Paste them into the current level with Ctrl+V."
+msgstr "Copy the selected actors. Paste them into the current level with Ctrl+V."
+
+#. Key:	PinPaletteTip
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(231)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(231)
+msgctxt "DualMapEditor,PinPaletteTip"
+msgid "Keep the palette above other windows."
+msgstr "Keep the palette above other windows."
+
+#. Key:	PinPalette
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(233)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(233)
+msgctxt "DualMapEditor,PinPalette"
+msgid "Keep on Top"
+msgstr "Keep on Top"
+
+#. Key:	PartitionedPreview
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(240)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/DualMapEditorModule.cpp(240)
+msgctxt "DualMapEditor,PartitionedPreview"
+msgid "World Partition: only loaded actors are shown."
+msgstr "World Partition: only loaded actors are shown."
+
+#. Key:	CopyFailed
+#. SourceLocation:	Plugins/DualMapEditor/Source/DualMapEditor/Private/SLevelAssetPreview.cpp(68)
+#: Plugins/DualMapEditor/Source/DualMapEditor/Private/SLevelAssetPreview.cpp(68)
+msgctxt "DualMapEditor,CopyFailed"
+msgid "These actors could not be copied. Check for references to actors in the source level."
+msgstr "These actors could not be copied. Check for references to actors in the source level."
+
